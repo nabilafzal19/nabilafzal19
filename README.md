@@ -11,10 +11,10 @@ I enjoy building complete solutions, from designing user interfaces and developi
 **My Engineering Focus:**
 
 - **Frontend:** React.js, Next.js, JavaScript, TypeScript
-- **Backend:** Python, FastAPI, Node.js, Express.js
+- **Backend:**  Node.js, Express.js, Nest.js, Python 
 - **AI/ML:** Scikit-learn, PyTorch, Machine Learning, Deep Learning
 - **Generative AI:** LLMs, RAG, LangChain, LangGraph, AI Agents
-- **Databases:** PostgreSQL, MongoDB, Redis, ChromaDB
+- **Databases:** PostgreSQL, SQL, MongoDB, Redis, ChromaDB
 - **Cloud & DevOps:** Docker, GitHub Actions, AWS, CI/CD
 
 My approach to engineering:
